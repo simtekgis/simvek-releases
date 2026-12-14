@@ -5,7 +5,7 @@ Instaladores oficiais do **SIMVEK GIS**, sistema de informação geoespacial e s
 
 - Site, preços e documentação: <https://simvek.pages.dev>
 - Transferir a versão mais recente: [Releases](https://github.com/JGouveia03/simvek-releases/releases/latest)
-- Contacto: simtekgis@gmail.com
+- Contacto: SIMVEKGIS@outlook.pt
 
 Cada versão inclui 14 dias de avaliação gratuita com todas as funcionalidades. Para confirmar que o instalador não foi
 alterado, compare o SHA-256 indicado nas notas da versão com o do ficheiro:
